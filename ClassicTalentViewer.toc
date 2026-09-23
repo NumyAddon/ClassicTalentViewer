@@ -2,6 +2,8 @@
 ## Title: Classic Talent Viewer
 ## Notes: View any spec's talents from any character
 ## Author: Numy
+## X-GameType: [Game]
+## X-GameFamily: [Family]
 ## IconTexture: Interface\Addons\ClassicTalentViewer\media\icon
 ## Version: @project-version@
 ## SavedVariables: ClassicTalentViewerDB
